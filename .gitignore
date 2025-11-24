@@ -1,0 +1,19 @@
+# Build artifacts
+*.img
+*.zip
+*.o
+*.ko
+*.so
+
+# Android build temp
+out/
+*.intermediates/
+*.log
+*.tmp
+
+# IDE/editor files
+*.swp
+*.swo
+*.DS_Store
+.idea/
+.vscode/
